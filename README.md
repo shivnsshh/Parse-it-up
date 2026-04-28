@@ -124,3 +124,10 @@ Never copy `.venv` between machines or projects.
 ## Supported input
 
 Numbers, `+ - * /`, parentheses, optional spaces. Example: `(1+2)*3.5`.
+
+
+## Team-
+1) Aaditya Tyagi (Team Lead)
+2) Adheeraj Lama
+3) Shivansh Gwari
+4) Yash Chauhan
